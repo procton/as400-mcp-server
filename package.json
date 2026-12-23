@@ -22,7 +22,7 @@
     "dotenv": "^16.4.5",
     "java": "^0.18.0",
     "node-jt400": "^7.0.1",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22",
