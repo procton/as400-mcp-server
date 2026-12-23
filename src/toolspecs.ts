@@ -6,6 +6,7 @@
  * Nelle descrizioni, {daRiga} & co. diventano il nome del parametro nella lingua scelta. */
 import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
+import type { ToolAnnotations } from '@modelcontextprotocol/sdk/types.js';
 import { PARAM_EN, getLocale, internalParamName, paramName, t, type Msg } from './i18n.js';
 import type { ToolResult } from './tools/common.js';
 import { sourceList, sourceRead, sourceSearch, sourceRefs } from './tools/source.js';
@@ -470,7 +471,14 @@ export const TOOLS: ToolSpec[] = [
 
 /* ---------- registrazione ---------- */
 
-const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const;
+// Tutti i tool sono di sola lettura. I quattro hint vanno dichiarati esplicitamente (anche i false):
+// alcune directory MCP li richiedono tutti come booleani.
+const READ_ONLY: ToolAnnotations = {
+  readOnlyHint: true,
+  destructiveHint: false,
+  idempotentHint: true,
+  openWorldHint: true,
+};
 
 /** {daRiga} & co. → nome del parametro nella lingua scelta (anche per i nomi uguali nelle due lingue, es. {file}). */
 function nameMap(): Record<string, string> {

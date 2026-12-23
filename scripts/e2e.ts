@@ -49,7 +49,10 @@ async function suite(locale: Locale): Promise<void> {
   /* --- tool: elenco, schema nella lingua scelta --- */
   const tools = (await client.listTools()).tools;
   ok(tools.length === 27, 'tool registrati (27)', `${tools.length}`);
-  ok(tools.every((t) => t.annotations?.readOnlyHint === true), 'tutti i tool sono readOnlyHint');
+  ok(tools.every((t) => t.annotations?.readOnlyHint === true
+    && t.annotations?.destructiveHint === false
+    && t.annotations?.idempotentHint === true
+    && t.annotations?.openWorldHint === true), 'tutti i tool hanno i quattro hint espliciti');
   const names = new Set(tools.map((t) => t.name));
   for (const x of ['as400_sql_query', 'as400_source_read', 'as400_ifs_read', 'as400_spool_read', 'as400_dds_describe']) ok(names.has(x), `tool ${x}`);
   const sr = tools.find((t) => t.name === 'as400_source_read')!;

@@ -7,6 +7,7 @@
 [![IBM i](https://img.shields.io/badge/IBM%20i-7.4-blue)](https://www.ibm.com/products/ibm-i)
 [![M8ven Verified](https://m8ven.ai/badge/mcp/procton-as400-mcp-server-1x78um?variant=verified&v=9ce0106388b573d66386bf15848517b2)](https://m8ven.ai/mcp/procton-as400-mcp-server-1x78um?s=readme)
 
+
 **Lingua / Language:** [English](README.md) · Italiano
 
 Server MCP (stdio) **read-only** per collegare un assistente AI a un sistema IBM i (AS/400):
