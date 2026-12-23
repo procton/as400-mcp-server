@@ -5,6 +5,7 @@
 [![Java](https://img.shields.io/badge/Java-JDK%2021%2B-ED8B00)](https://openjdk.org)
 [![MCP](https://img.shields.io/badge/MCP-compatible-purple)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)
 [![IBM i](https://img.shields.io/badge/IBM%20i-7.4-blue)](https://www.ibm.com/products/ibm-i)
+[![M8ven Verified](https://m8ven.ai/badge/mcp/procton-as400-mcp-server-1x78um?variant=verified&v=9ce0106388b573d66386bf15848517b2)](https://m8ven.ai/mcp/procton-as400-mcp-server-1x78um?s=readme)
 
 **Lingua / Language:** [English](README.md) · Italiano
 
